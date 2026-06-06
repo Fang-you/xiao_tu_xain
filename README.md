@@ -1,104 +1,224 @@
-## 项目简介​
-￼
-本项目是一款复刻小兔鲜核心风格的企业级电商实战项目，参考CSDN小兔鲜项目指导规范，聚焦前端实战能力提升，专为刚掌握HTML、CSS、JavaScript原生三件套，或熟悉Vue3技术栈的新手打造，是理论转实践、巩固基础的优质练习场。​
-项目以美食/生鲜电商为主题，模拟完整电商业务闭环，一套代码适配微信小程序、H5、App三端运行，无需复杂环境配置，克隆即可上手开发，既可以作为前端新手的实战项目补充简历，也可作为教学案例、个人练手素材，开源免费，支持自由改编、二次开发和商用（遵循MIT协议）。​
-核心定位：新手友好、实战导向、多端适配、代码规范，助力开发者快速掌握电商项目开发逻辑，提升前端实战能力和项目架构思维。​
-## 技术栈详情​
-￼
-参考小兔鲜项目技术选型，兼顾基础巩固和企业实战需求，技术栈清晰易懂，无过度复杂依赖，具体如下：​
-•
-前端核心：Vue3 + TypeScript（类型安全护航，减少开发错误）​
-•
-框架支撑：UniApp（一套代码多端运行，适配H5、微信小程序、App）​
-•
-状态管理：Pinia（替代Vuex，轻量高效，适配Vue3组合式API）​
-•
-UI组件：Uni UI / Element Plus（丰富组件库，加速开发，提升页面美观度）​
-•
-数据交互：Axios（封装请求拦截、响应拦截，处理接口通信）​
-•
-编码规范：ESLint + Prettier + Git Hooks（统一代码风格，避免混乱）​
-•
-基础支撑：HTML5 + CSS3（语义化布局、响应式设计，适配不同设备）​
-•
-交互实现：JavaScript（原生交互逻辑，如表单验证、页面跳转、动态效果）​
-•
-其他工具：Git（版本控制）、Vite（快速构建，提升开发效率）​
-## 核心功能模块​
-￼
-复刻小兔鲜电商核心业务流程，覆盖从用户进入页面到完成购物的全场景，模块划分清晰，低耦合易维护，具体功能如下：​
-1.
-首页模块：轮播图展示、热门商品推荐、分类导航、限时活动展示，优化用户第一眼体验，提升商品曝光率；​
-2.
-商品模块：商品分类（一级/二级分类）、商品搜索、商品详情（规格参数、库存、评价）、商品收藏，助力用户快速找到目标商品；​
-3.
-购物车模块：商品添加/删除/修改数量、全选/反选、价格实时计算、商品结算，模拟真实购物车交互逻辑；​
-4.
-订单模块：订单创建、订单列表、订单详情、订单状态跟踪（待付款/待发货/已完成）、售后服务申请，覆盖订单全生命周期；​
-5.
-支付模块：集成微信支付接口，模拟支付流程，确保交易安全可靠，同时支持支付状态同步；​
-6.
-用户模块：微信一键登录（免密码登录）、个人信息编辑、地址管理、收藏夹、订单历史查询，提升用户粘性；​
-7.
-基础功能：表单验证（登录、注册）、页面路由守卫、错误处理、加载状态提示，优化用户体验。​
-## 项目亮点​
-￼
-•
-✅ 新手友好：零门槛接入，无需配置复杂开发环境，克隆仓库即可启动，每一页都是独立实践单元，随学随练；​
-•
-✅ 多端适配：基于UniApp开发，一套代码运行于H5、微信小程序、App，无需重复开发，适配不同使用场景；​
-•
-✅ 代码规范：遵循企业级编码标准，注释清晰，结构合理，可直接作为简历项目参考，便于后期维护和扩展；​
-•
-✅ 实战导向：复刻小兔鲜核心业务，贴合企业电商开发需求，学完可快速胜任基础电商项目开发；​
-•
-✅ 配套齐全：附完整接口文档、开发笔记，遇到问题可快速排查，同时支持社区交流、代码贡献；​
-•
-✅ 开源自由：基于MIT许可证，可自由使用、改编、分享，商用无限制，助力开发者快速复用项目成果。​
-## 快速上手（安装与启动）​
-￼
-### 前提条件​
-已安装Node.js（建议v16+）、Git、HBuilderX（开发UniApp推荐），熟悉基本的Git命令和前端开发基础。​
-### 安装步骤​
-1.
-克隆仓库到本地​
-2.
-安装项目依赖​
-3.
-启动项目（根据需要选择对应端）​
-4.
-访问项目​
-5.
-H5端：启动成功后，浏览器访问 http://localhost:8080 即可查看；​
-6.
-微信小程序端：启动成功后，打开微信开发者工具，导入项目根目录，即可预览；​
-7.
-App端：使用HBuilderX打开项目，运行到手机模拟器或真实设备，即可体验。​
-## 项目结构说明​
-￼
-​
-bash
-￼
-￼
-￼
-自动换行
-￼
-复制
-￼
-​
-￼
-## 接口文档​
-￼
-项目配套完整接口文档，模拟真实电商接口逻辑，支持商品、购物车、订单、用户等所有模块的接口调用，接口文档地址如下：​
-📗 小兔鲜风格电商项目接口文档（Apifox）​
-接口已封装在src/api目录下，可直接调用，无需额外配置，若需修改接口地址，可在utils/request.js中调整基础路径。​
-## 开发规范​
-￼
-•
-代码风格：遵循ESLint+Prettier规范，禁止冗余代码、未使用变量，注释清晰（关键逻辑必须加注释）；​
-•
-分支管理：master/main分支为稳定版本，开发新功能请创建feature/*分支，修复bug请创建fix/*分支；​
-•
-提交规范：提交代码时，commit信息需清晰明了，格式为「类型: 描述」，例如「feat: 新增商品收藏功能」「fix: 修复购物车价格计算错误」；​
-•
-组件开发：公共组件统一放在components目录下，命名规范为xxx.vue（小写字母+连字符），组件内部逻辑清晰，尽量复用。
+# Vue Rabbit 🐰
+
+一个基于 Vue 3 + Vite 构建的现代化电商项目，实现了完整的在线购物流程。
+
+## ✨ 项目特性
+
+- 🚀 **现代技术栈**：Vue 3 + Vite + Pinia + Vue Router
+- 🎨 **UI 组件库**：Element Plus + 自动按需导入
+- 📱 **响应式设计**：适配不同屏幕尺寸
+- 🔐 **用户认证**：完整的登录注册和权限管理
+- 🛒 **购物功能**：商品浏览、购物车、下单支付
+- 💾 **状态持久化**：Pinia + pinia-plugin-persistedstate
+- 🖼️ **图片懒加载**：优化页面加载性能
+- 🎯 **代码规范**：ESLint 代码检查
+
+## 📦 技术栈
+
+### 核心依赖
+- **Vue 3** - 渐进式 JavaScript 框架
+- **Vite** - 下一代前端构建工具
+- **Pinia** - Vue 官方状态管理库
+- **Vue Router** - 官方路由管理器
+- **Element Plus** - Vue 3 组件库
+- **Axios** - HTTP 客户端
+- **VueUse** - Vue 组合式 API 工具集
+- **Day.js** - 轻量级日期处理库
+
+### 开发工具
+- **unplugin-auto-import** - API 自动导入
+- **unplugin-vue-components** - 组件自动导入
+- **Sass** - CSS 预处理器
+- **ESLint** - 代码检查工具
+
+## 🎯 核心功能
+
+### 用户模块
+- 用户登录/注册
+- 个人信息管理
+- 订单查询和管理
+
+### 商品模块
+- 首页商品展示
+- 商品分类浏览
+- 商品详情查看
+- 商品搜索
+
+### 购物流程
+- 购物车管理（增删改查）
+- 订单结算
+- 在线支付
+- 支付回调处理
+
+## 📁 项目结构
+
+```
+vue-rabbit/
+├── public/                 # 静态资源
+├── src/
+│   ├── apis/              # API 接口定义
+│   │   ├── cart.js        # 购物车接口
+│   │   ├── category.js    # 分类接口
+│   │   ├── checkout.js    # 结算接口
+│   │   ├── detail.js      # 详情接口
+│   │   ├── home.js        # 首页接口
+│   │   ├── order.js       # 订单接口
+│   │   ├── pay.js         # 支付接口
+│   │   └── user.js        # 用户接口
+│   ├── assets/            # 资源文件
+│   ├── components/        # 全局组件
+│   │   ├── ImageView/     # 图片预览组件
+│   │   └── XtxSku/        # SKU 选择组件
+│   ├── composables/       # 组合式 API
+│   │   └── useCountDown.js # 倒计时 Hook
+│   ├── directives/        # 自定义指令
+│   │   └── index.js       # 懒加载指令
+│   ├── router/            # 路由配置
+│   ├── stores/            # Pinia 状态管理
+│   │   ├── cartStore.js   # 购物车状态
+│   │   ├── categoryStore.js # 分类状态
+│   │   └── userStore.js   # 用户状态
+│   ├── styles/            # 样式文件
+│   │   ├── element/       # Element Plus 主题定制
+│   │   ├── common.scss    # 公共样式
+│   │   └── var.scss       # 变量定义
+│   ├── utils/             # 工具函数
+│   │   └── http.js        # Axios 封装
+│   ├── views/             # 页面组件
+│   │   ├── Home/          # 首页
+│   │   ├── Category/      # 分类页
+│   │   ├── SubCategory/   # 子分类页
+│   │   ├── Detail/        # 详情页
+│   │   ├── CartList/      # 购物车页
+│   │   ├── Checkout/      # 结算页
+│   │   ├── Pay/           # 支付页
+│   │   ├── Member/        # 会员中心
+│   │   ├── Login/         # 登录页
+│   │   └── Layout/        # 布局组件
+│   ├── App.vue            # 根组件
+│   └── main.js            # 入口文件
+├── index.html             # HTML 模板
+├── vite.config.js         # Vite 配置
+├── jsconfig.json          # JS 配置
+├── package.json           # 项目依赖
+└── README.md              # 项目说明
+```
+
+## 🚀 快速开始
+
+### 环境要求
+
+- Node.js >= 14.0.0
+- npm >= 6.0.0
+
+### 安装依赖
+
+```bash
+npm install
+```
+
+### 开发模式
+
+```bash
+npm run dev
+```
+
+访问 [http://localhost:5173](http://localhost:5173) 查看项目
+
+### 生产构建
+
+```bash
+npm run build
+```
+
+### 预览构建结果
+
+```bash
+npm run preview
+```
+
+### 代码检查
+
+```bash
+npm run lint
+```
+
+## 🔧 配置说明
+
+### 路径别名
+
+项目配置了 `@` 别名指向 `src` 目录：
+
+```javascript
+import Component from '@/components/Component.vue'
+```
+
+### Element Plus 按需导入
+
+项目使用 `unplugin-vue-components` 和 `unplugin-auto-import` 实现 Element Plus 组件和 API 的自动按需导入，无需手动引入。
+
+### Sass 样式
+
+全局自动导入了主题变量和 Element Plus 定制样式：
+- `@/styles/element/index.scss` - Element Plus 主题定制
+- `@/styles/var.scss` - 全局变量
+
+### API 基础配置
+
+API 请求基础地址配置在 [src/utils/http.js:6](src/utils/http.js#L6)：
+
+```javascript
+baseURL: 'http://pcapi-xiaotuxian-front-devtest.itheima.net'
+```
+
+### 状态持久化
+
+使用 `pinia-plugin-persistedstate` 插件实现 Pinia 状态持久化，用户信息和购物车数据会自动保存到 localStorage。
+
+## 🎨 开发建议
+
+### 推荐 IDE
+
+- [VS Code](https://code.visualstudio.com/)
+- [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) 插件（需禁用 Vetur）
+- [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin)
+
+### 代码规范
+
+项目使用 ESLint 进行代码检查，配置了 Vue 3 规则。提交代码前请运行 `npm run lint` 确保代码符合规范。
+
+## 📝 主要页面路由
+
+| 路径 | 说明 |
+|------|------|
+| `/` | 首页 |
+| `/login` | 登录页 |
+| `/category/:id` | 商品分类页 |
+| `/category/sub/:id` | 子分类页 |
+| `/detail/:id` | 商品详情页 |
+| `/cartlist` | 购物车页 |
+| `/checkout` | 订单结算页 |
+| `/pay` | 支付页 |
+| `/paycallback` | 支付回调页 |
+| `/member` | 会员中心 |
+| `/member/order` | 我的订单 |
+
+## 🔐 认证机制
+
+项目使用 JWT Token 进行身份认证：
+1. 登录成功后，Token 存储在 Pinia 状态中并持久化
+2. Axios 请求拦截器自动在请求头添加 `Authorization: Bearer ${token}`
+3. 响应拦截器统一处理错误信息
+
+## 📄 许可证
+
+本项目仅供学习交流使用
+
+## 🤝 贡献
+
+欢迎提交 Issue 和 Pull Request
+
+---
+
+Made with ❤️ using Vue 3 + Vite
+
